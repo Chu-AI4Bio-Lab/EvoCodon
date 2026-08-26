@@ -1,0 +1,26 @@
+# Template for custom DPO experiments. Preference construction is supplied by a user module.
+sft_checkpoint_path: ${EVOCODON_CHECKPOINT_DIR}/reference_base.pt
+policy_checkpoint_path: null
+output_dir: ${EVOCODON_RUN_ROOT}/dpo
+train_csv_path: ${EVOCODON_DATA_ROOT}/dpo_train.csv
+codon_usage_path: ${EVOCODON_DATA_ROOT}/Species_Codon_Frequencies.csv
+provider_module: your_project.preference_policy
+provider_class: YourPreferenceProvider
+provider_kwargs: {}
+actor_gpus: [0]
+learner_gpu: 1
+beta: null
+learning_rate: null
+batch_size: null
+max_steps: null
+weight_decay: 0.0
+gradient_clip: 1.0
+length_normalization: false
+d_model: 256
+n_encoder_layers: 3
+n_decoder_layers: 3
+n_heads: 4
+mamba_d_state: 8
+mamba_expand: 2
+ffn_multiplier: 2
+max_decode_len: 1024

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local environments / editors
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+._*
+
+# Runtime outputs
+runs/
+dpo_output/
+outputs/
+*.log
+
+# Model parameters are intentionally not distributed from this repository.
+*.pt
+*.pth
+*.ckpt
+checkpoints/*
+!checkpoints/README.md
+
+# Large local preprocessing products
+*.mmap
+*.npy
+*.parquet
+processed_cache/

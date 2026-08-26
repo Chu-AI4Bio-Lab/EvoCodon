@@ -1,0 +1,2 @@
+# Public resource tables are byte-frozen; do not normalize line endings or text-diff them.
+*.csv -text -diff linguist-generated=true

@@ -1,0 +1,8 @@
+schema_version: 2
+pretraining_summary:
+  records_after_id_deduplication: 11241860
+  unique_species: 14438
+  duplicate_ids_removed: 135181
+release_notes:
+  - Aggregate corpus statistics are provided for reproducibility context.
+  - Raw training tables and corpus-construction recipes are managed separately.

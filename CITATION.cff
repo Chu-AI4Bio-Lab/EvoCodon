@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use EvoCodon in your research, please cite the accompanying manuscript."
+title: "EvoCodon: Rhythm-aware coding sequence design via preference-optimized state-space models"
+version: 0.1.0
+date-released: 2026-08-25
+authors:
+  - given-names: Yao
+    family-names: Xuan
+  - given-names: Sikang
+    family-names: Chen
+  - given-names: Yiping
+    family-names: Liu
+  - given-names: Xiucai
+    family-names: Ye
+  - given-names: Yanyi
+    family-names: Chu
+  - given-names: Xiangxiang
+    family-names: Zeng
+license: MIT

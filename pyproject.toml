@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evocodon"
+version = "0.2.0"
+description = "Rhythm-aware coding sequence design with species-conditioned state-space models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Yao Xuan"},
+  {name = "Sikang Chen"},
+  {name = "Yiping Liu"},
+  {name = "Xiucai Ye"},
+  {name = "Yanyi Chu"},
+  {name = "Xiangxiang Zeng"},
+]
+dependencies = [
+  "torch>=2.2",
+  "mamba-ssm>=2.2.6",
+  "numpy>=1.26",
+  "pandas>=2.0",
+  "PyYAML>=6",
+  "dtw-python>=1.5",
+  "tqdm>=4.66",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.optional-dependencies]
+metrics = ["ViennaRNA>=2.6"]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6", "build>=1.2"]
+
+[project.scripts]
+evocodon-pretrain = "evocodon.training.entrypoint:main"
+evocodon-dpo = "evocodon.dpo.entrypoint:main"
+evocodon-preprocess-long = "evocodon.data.preprocess_long:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+evocodon = ["resources/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

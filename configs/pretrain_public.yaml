@@ -1,0 +1,31 @@
+# Compact reference configuration for custom experiments.
+data:
+  meta_data_path: ${EVOCODON_DATA_ROOT}/processed/dataset_meta.pt
+  data_root: ${EVOCODON_DATA_ROOT}/processed
+  max_src_len: 1024
+  max_tgt_len: 1024
+  val_count: 256
+model:
+  d_model: 256
+  n_encoder_layers: 3
+  n_decoder_layers: 3
+  n_heads: 4
+  mamba_d_state: 8
+  mamba_expand: 2
+  ffn_multiplier: 2
+  dtype: bfloat16
+train:
+  output_dir: ${EVOCODON_RUN_ROOT}/reference_pretrain
+  batch_size: 4
+  epochs: 5
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  label_smoothing: 0.0
+  optimizer: adamw
+  scheduler: none
+  target_global_batch_size: 16
+  val_steps: 500
+  save_steps: 2000
+  seed: 42
+  num_workers: 4
+  gpu_ids: "0"
