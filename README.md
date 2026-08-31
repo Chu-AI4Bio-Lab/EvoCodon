@@ -84,10 +84,12 @@ The preprocessing interface accepts `Species`, `Protein_Sequence`, and `CDS_Sequ
 > Yao Xuan, Sikang Chen, Yiping Liu, Xiucai Ye*, Yanyi Chu*, Xiangxiang Zeng*
 
 ```bibtex
-@article{xuan2026evocodon,
-  title={EvoCodon: Rhythm-aware coding sequence design via preference-optimized state-space models},
-  author={Xuan, Yao and Chen, Sikang and Liu, Yiping and Ye, Xiucai and Chu, Yanyi and Zeng, Xiangxiang},
-  year={2026}
+@misc{xuan2026evocodon,
+  title   = {EvoCodon enables host-controllable and rhythm-aware coding sequence design with proportional increases in protein expression and activity},
+  author  = {Xuan, Yao and Zhang, Huayang and Zhao, Ying and Chen, Sikang and Liu, Yiping and Yan, Zhihao and Ge, Yuli and Tang, Junjie and Xie, Zongyu and Ji, Yutong and Li, Kun and Liu, Jizhou and Luo, Yuxuan and Ye, Xiucai and Chu, Yanyi and Zeng, Xiangxiang},
+  year    = {2026},
+  note    = {Manuscript},
+  url     = {https://github.com/Chu-AI4Bio-Lab/EvoCodon}
 }
 ```
 
